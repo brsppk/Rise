@@ -1,0 +1,59 @@
+# Custom project folders & environment files (Raziq)
+/public/psc_images/
+/public/edt_files/
+/public/storage_old_backup/
+/storage/app/public
+
+.env
+.env.*
+.env.backup
+.env.production
+
+# Archives & OS files
+*.tar.gz
+*.zip
+*.rar
+Thumbs.db
+Desktop.ini
+*.lnk
+.DS_Store
+
+# Laravel & PHP dependencies
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+.phpactor.json
+.phpunit.result.cache
+/auth.json
+
+# Docker & Homestead
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+
+# Logs
+*.log
+npm-debug.log
+yarn-error.log
+
+# IDEs and Editors
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# Public & Asset rules
+!/public/assets
+!/public/assets/*
+/resources/assets/vendor/fonts/flags/**
+/resources/assets/vendor/fonts/fontawesome/**
+/public/css
+/public/js
+/public/mix-manifest.json
+!/resources/assets/vendor/js/template-customizer.js

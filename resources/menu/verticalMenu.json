@@ -1,0 +1,271 @@
+{
+  "menu": [
+    
+    {
+      "name": "Program Dashboard",
+      "url": "/dashboard/modules-analytics",
+      "slug": "dashboard.modules-analytics"
+    },
+    {
+      "menuHeader": "Enterprise Development"
+    },
+    {
+      "name": "Poverty Dashboard",
+      "url": "/dashboard/poverty-dashboard",
+      "slug": "dashboard.poverty-dashboard"
+    },
+     {
+          "name": "Outreach Dashboard",
+          "url": "/dashboard/pwr",
+          "slug": "dashboard.pwr.index"
+        },
+    {
+      "name": "PWR",
+      "icon": "menu-icon icon-base ri ri-survey-line",
+      "slug": "pwr",
+      "submenu": [
+        {
+          "url": "/pwr?status=pending",
+          "name": "Pending",
+          "slug": "pwr-pending"
+        },
+        {
+          "url": "/pwr?status=forwarded",
+          "name": "Forwarded",
+          "slug": "pwr.forwarded"
+        },
+        {
+          "url": "/pwr?status=under_review",
+          "name": "Under Review",
+          "slug": "pwr.under_review"
+        },
+        {
+          "url": "/pwr?status=approved",
+          "name": "Approved",
+          "slug": "pwr.approved"
+        }
+      ]
+    },
+    {
+      "name": "PSC",
+      "icon": "menu-icon icon-base ri ri-bill-line",
+      "slug": "psc",
+      "permission": "psc-list",
+      "submenu": [
+        {
+          "url": "/psc?status=forwarded",
+          "name": "Forwarded",
+          "slug": "psc.forward"
+        },
+        {
+          "url": "/psc?status=under_review",
+          "name": "Under Review",
+          "slug": "psc.under_review"
+        },
+        {
+          "url": "/psc?status=approved",
+          "name": "Approved",
+          "slug": "psc.approved"
+        }
+      ]
+    },
+    {
+      "name": "LIP",
+      "icon": "menu-icon icon-base ri ri-file-list-line",
+      "slug": "lip",
+      "permission": "lip-list",
+      "submenu": [
+        {
+          "url": "/lip/create",
+          "name": "Create LIP",
+          "slug": "lip-create",
+          "permission": "lip-create"
+        },
+        {
+          "url": "/lip?status=forwarded",
+          "name": "Forwarded",
+          "slug": "lip.forwarded"
+        },
+        {
+          "url": "/lip?status=under_review",
+          "name": "Under Review",
+          "slug": "lip.under_review"
+        },
+        {
+          "url": "/lip?status=approved",
+          "name": "Approved",
+          "slug": "lip.approved"
+        }
+      ]
+    },
+    {
+      "name": "TVET",
+      "icon": "menu-icon icon-base ri ri-briefcase-4-line",
+      "slug": "tvet",
+      "permission": "tevet-list",
+      "submenu": [
+        {
+          "url": "/tvet/create",
+          "name": "Create TVET",
+          "slug": "tvet-create",
+          "permission": "tevet-create"
+        },
+        {
+          "url": "/tvet?status=forwarded",
+          "name": "Forwarded",
+          "slug": "tvet.forwarded"
+        },
+        {
+          "url": "/tvet?status=under_review",
+          "name": "Under Review",
+          "slug": "tvet.under_review"
+        },
+        {
+          "url": "/tvet?status=approved",
+          "name": "Approved",
+          "slug": "tvet.approved"
+        }
+      ]
+    },
+  
+ {
+      "name": "IGG",
+      "icon": "menu-icon icon-base ri ri-user-follow-line",
+      "slug": "igg",
+      "permission": "igg-list",
+      "submenu": [
+        {
+          "url": "/igg/eligible",
+          "name": "Eligible (PSC Approved)",
+          "slug": "igg.eligible",
+          "permission": "igg-list",
+          "roles": [
+            "admin",
+            "Admin",
+            "head_office",
+            "Head Office"
+          ]
+        },
+        {
+          "url": "/igg?status=forwarded",
+          "name": "Account & Trade",
+          "slug": "igg.forwarded",
+          "permission": "igg-list"
+        },
+        {
+          "url": "/igg?status=under_review",
+          "name": "Procurement & Distribution",
+          "slug": "igg.under_review",
+          "permission": "igg-list"
+        },
+        {
+          "url": "/igg?status=igg_under_review",
+          "name": "Forwarded",
+          "slug": "igg.igg_under_review",
+          "permission": "igg-list"
+        },
+        {
+          "url": "/igg?status=approved",
+          "name": "Approved",
+          "slug": "igg.approved",
+          "permission": "igg-list"
+        }
+      ]
+    },
+
+ {
+      "name": "EDT",
+      "icon": "menu-icon icon-base ri ri-store-2-line",
+      "slug": "edt",
+      "permission": "edt-list",
+      "submenu": [
+        {
+          "url": "/edt?status=forwarded",
+          "name": "Forwarded",
+          "slug": "edt.forwarded"
+        },
+        {
+          "url": "/edt?status=under_review",
+          "name": "Under Review",
+          "slug": "edt.under_review"
+        },
+        {
+          "url": "/edt?status=approved",
+          "name": "Approved",
+          "slug": "edt.approved"
+        }
+      ]
+    },
+
+
+
+    {
+      "name": "Village Profiling",
+      "icon": "menu-icon icon-base ri ri-git-commit-line",
+      "slug": "wizard-ex"
+    },
+
+
+ {
+      "menuHeader": "Social Cohesion"
+    },
+    {
+      "name": "Social Engagement",
+      "icon": "menu-icon icon-base ri ri-calendar-event-line",
+      "slug": "social-engagement",
+      "permission": "social-engagement-list",
+      "submenu": [
+        {
+          "url": "/social-engagement?status=forwarded",
+          "name": "Forwarded",
+          "slug": "social-engagement.forwarded",
+          "permission": "social-engagement-list"
+        },
+        {
+          "url": "/social-engagement?status=under_review",
+          "name": "Under Review",
+          "slug": "social-engagement.under_review",
+          "permission": "social-engagement-list"
+        },
+        {
+          "url": "/social-engagement?status=approved",
+          "name": "Approved",
+          "slug": "social-engagement.approved",
+          "permission": "social-engagement-list"
+        }
+      ]
+    },
+   
+
+
+    {
+      "menuHeader": "User Management"
+    },
+    {
+      "name": "Users",
+      "icon": "menu-icon icon-base ri ri-user-line",
+      "slug": "app-user",
+      "permission": "user-list",
+      "submenu": [
+        {
+          "url": "app/user/list",
+          "name": "List",
+          "slug": "app-user-list"
+        }
+      ]
+    },
+    {
+      "name": "Roles & Permissions",
+      "icon": "menu-icon icon-base ri ri-lock-2-line",
+      "slug": "app-access",
+      "permission": "role-list",
+      "submenu": [
+        {
+          "url": "app/access-roles",
+          "name": "Roles",
+          "slug": "app-access-roles"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/vendor
+
+# Custom project folders & environment files (Raziq)
+# Project folders to ignore
+/public/psc_images/
+/public/edt_files/
+/public/storage_old_backup/
+
+
+# Environment and secret files
+.env
+.env.*
+
+# Archives
+*.tar.gz
+*.zip
+*.rar
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS files
+.DS_Store
+
+# Editor and IDE folders
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+
+# .env
+.env.backup
+.env.production
+.phpactor.json
+.phpunit.result.cache
+
+docker-compose.override.yml
+
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/auth.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+!/public/assets
+!/public/assets/*
+/resources/assets/vendor/fonts/flags/**
+/resources/assets/vendor/fonts/fontawesome/**
+/public/css
+/public/js
+/public/mix-manifest.json
+# /public/assets/*
+# But not these files...
+# !/public/assets/json
+# /public/assets/json/*
+# !/public/assets/json/search-vertical.json
+# !/public/assets/json/search-horizontal.json
+
+# Except for 'template-customizer.js' inside 'resources/assets/vendor/js/'
+!/resources/assets/vendor/js/template-customizer.js

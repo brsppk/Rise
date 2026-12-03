@@ -1,0 +1,6 @@
+@"
+*
+public/
+!.gitignore
+"@ | Out-File -FilePath storage\app\.gitignore -Encoding utf8
+

@@ -1,0 +1,28 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::table('igg', function (Blueprint $table) {
+            $table->dropIndex('idx_igg_district');
+            $table->dropIndex('idx_igg_tehsil');
+            $table->dropIndex('idx_igg_uc');
+            $table->dropIndex('idx_igg_cnic');
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::table('igg', function (Blueprint $table) {
+            $table->index('district_id', 'idx_igg_district');
+            $table->index('tehsil_id', 'idx_igg_tehsil');
+            $table->index('uc_id', 'idx_igg_uc');
+            $table->index('cnic', 'idx_igg_cnic');
+        });
+    }
+};

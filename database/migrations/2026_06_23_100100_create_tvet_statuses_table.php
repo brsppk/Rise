@@ -1,0 +1,26 @@
+<?php
+
+use Illuminate\Database\Migrations\Migration;
+use Illuminate\Database\Schema\Blueprint;
+use Illuminate\Support\Facades\Schema;
+
+return new class extends Migration
+{
+    public function up(): void
+    {
+        Schema::create('tvet_statuses', function (Blueprint $table) {
+            $table->id();
+            $table->foreignId('tvet_data_id')->constrained('tvet_data')->cascadeOnDelete();
+            $table->enum('status', ['draft', 'forwarded', 'under_review', 'approved', 'rejected']);
+            $table->text('comments')->nullable();
+            $table->uuid('user_id')->nullable();
+            $table->foreign('user_id')->references('id')->on('users')->nullableOnDelete();
+            $table->timestamps();
+        });
+    }
+
+    public function down(): void
+    {
+        Schema::dropIfExists('tvet_statuses');
+    }
+};
